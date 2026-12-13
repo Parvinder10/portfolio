@@ -1,0 +1,507 @@
+{
+  "githubUsername": "Parvinder10",
+  "generatedAt": "2026-12-12T21:16:38Z",
+  "profile": {
+    "firstName": "PARVINDER",
+    "lastName": "KAUR",
+    "monogram": "PK",
+    "photo": "assets/profile_pic.jpg",
+    "cvFile": "assets/Parvinder_Kaur_General_Resume.pdf",
+    "motto": "CRAFT \u00b7 PRECISION \u00b7 VELOCITY",
+    "quote": "\u201cThose who aspire to great engineering never settle for fragile abstractions \u2014 build systems that endure.\u201d",
+    "tagline": "Computer Science undergraduate (Class of 2027) crafting resilient C++20 engines, self-healing multimodal AI pipelines, and verified distributed software.",
+    "email": "parvkaur3010@gmail.com",
+    "phone": "+91 6378020346",
+    "location": "Alwar / Phagwara, India",
+    "githubUrl": "https://github.com/Parvinder10",
+    "linkedinUrl": "https://www.linkedin.com/in/parvinder-kaur30",
+    "openSourceUrl": "https://github.com/Priyanshu-byte-coder/devtrack",
+    "codeSnippet": "while (alive) { dream(); architect(); build(); launch(); }",
+    "hometown": "Alwar, Rajasthan",
+    "education": [
+      {
+        "institution": "Lovely Professional University",
+        "degree": "B.Tech in Computer Science & Engineering (2023 \u2013 2027)",
+        "cgpa": "7.23",
+        "hometown": "Alwar, Rajasthan"
+      }
+    ]
+  },
+  "stats": {
+    "leetcode": "300+",
+    "publicRepos": 27,
+    "liveApps": 7,
+    "certifications": 6,
+    "curatedCount": 8
+  },
+  "experience": [
+    {
+      "role": "DELOITTE \u2014 FORENSIC & ANALYTICS SIMULATION (FORAGE)",
+      "period": "DEC 2026",
+      "detail": "Investigated operational telemetry anomalies and built executive visual models using SQL, Python, Power BI, and Excel."
+    },
+    {
+      "role": "JPMORGAN CHASE & CO. \u2014 SOFTWARE ENGINEERING (FORAGE)",
+      "period": "JUN 2026",
+      "detail": "Configured Apache Kafka event consumers with H2 relational persistence and validated Spring REST API controllers."
+    },
+    {
+      "role": "CIPHERSCHOOLS \u2014 ALGORITHMS & SYSTEMS TRAINING",
+      "period": "JUN\u2013JUL 2025",
+      "detail": "Intensive data structures & algorithms engineering; solved 300+ LeetCode problems emphasizing optimal complexity."
+    },
+    {
+      "role": "BOSCH CLUB \u2014 VICE PRESIDENT",
+      "period": "AUG 2025 \u2013 PRESENT",
+      "detail": "Spearheaded campus engineering workshops, technical operations, and student hackathons."
+    },
+    {
+      "role": "MEETMUX HACKATHON \u2014 TOP 3 PODIUM",
+      "period": "SEP 2026",
+      "detail": "Secured Top 3 placement out of competing teams through end-to-end architecture and live prototype execution."
+    },
+    {
+      "role": "VISION SANSTHAN NGO & PINGLA GHAR",
+      "period": "2024",
+      "detail": "Taught practical computing & AI literacy to children and coordinated community outreach drives."
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "LANGUAGES & CORE",
+      "items": [
+        "C++20",
+        "Java 21",
+        "Python 3.11+",
+        "TypeScript",
+        "SQL",
+        "Spring Boot 3",
+        "FastAPI",
+        "POSIX / mmap / SIMD"
+      ]
+    },
+    {
+      "title": "INTELLIGENT SYSTEMS",
+      "items": [
+        "PyTorch",
+        "Hugging Face VLMs",
+        "PEFT / LoRA",
+        "LangGraph.js",
+        "pgvector RAG",
+        "Neo4j GraphRAG",
+        "XGBoost",
+        "SHAP",
+        "MLflow"
+      ]
+    },
+    {
+      "title": "DATA ARCHITECTURE",
+      "items": [
+        "PostgreSQL 16",
+        "Power BI (DAX)",
+        "Tableau",
+        "Apache Superset",
+        "PySpark MLlib",
+        "Airflow",
+        "Star Schema",
+        "Kafka"
+      ]
+    },
+    {
+      "title": "WEB, RELIABILITY & CI",
+      "items": [
+        "Next.js 14",
+        "React 18",
+        "Tailwind CSS",
+        "Playwright",
+        "Vitest",
+        "Pytest",
+        "Docker",
+        "GitHub Actions CI/CD"
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "title": "Privacy & Security in Online Social Media",
+      "issuer": "NPTEL",
+      "date": "Oct 2025",
+      "image": "assets/privacy_security_cert.jpg",
+      "quote": "VERIFIED SECURITY & PRIVACY CREDENTIAL COVERING ONLINE THREATS, OSINT & CRYPTOGRAPHIC SAFEGUARDS."
+    },
+    {
+      "title": "Data Structures & Algorithms in Java",
+      "issuer": "CipherSchools \u00b7 LPU",
+      "date": "Jun\u2013Jul 2025",
+      "image": "assets/cipher_schools_cert.jpg",
+      "quote": "INTENSIVE DATA STRUCTURES & ALGORITHMS ENGINEERING PROGRAM BACKED BY 300+ LEETCODE SOLVES."
+    },
+    {
+      "title": "ChatGPT, Generative AI and LLM",
+      "issuer": "Certification",
+      "date": "Sep 2025",
+      "image": "assets/chatgpt_llm_cert.jpg",
+      "quote": "FOUNDATION IN LARGE LANGUAGE MODELS, PROMPT ARCHITECTURES & PRODUCTION WORKFLOWS."
+    },
+    {
+      "title": "Build Generative AI Apps & Solutions",
+      "issuer": "Certification",
+      "date": "Sep 2025",
+      "image": "assets/gen_ai_nocode_cert.jpg",
+      "quote": "RAPID PROTOTYPING OF GENERATIVE AI APPLICATIONS AND AUTOMATED PIPELINES."
+    },
+    {
+      "title": "Generative AI Specialization",
+      "issuer": "Certification",
+      "date": "2025",
+      "image": "assets/cert_gen_ai.jpg",
+      "quote": "END-TO-END APPLIED GENERATIVE SYSTEMS, EMBEDDINGS AND EVALUATION TECHNIQUES."
+    },
+    {
+      "title": "Responsive Web & JS Engineering",
+      "issuer": "freeCodeCamp",
+      "date": "2025",
+      "image": "assets/freecodecamp_cert.png",
+      "quote": "MODERN WEB ARCHITECTURE, ACCESSIBLE SEMANTIC HTML5, CSS LAYOUTS & JAVASCRIPT ALGORITHMS."
+    }
+  ],
+  "autoDetectedSkills": [
+    [
+      "python",
+      13
+    ],
+    [
+      "typescript",
+      6
+    ],
+    [
+      "html",
+      2
+    ],
+    [
+      "javascript",
+      2
+    ],
+    [
+      "c++",
+      2
+    ],
+    [
+      "data-analytics",
+      1
+    ],
+    [
+      "machine-learning",
+      1
+    ],
+    [
+      "plotly",
+      1
+    ],
+    [
+      "pyspark",
+      1
+    ],
+    [
+      "random-forest",
+      1
+    ],
+    [
+      "streamlit",
+      1
+    ],
+    [
+      "java",
+      1
+    ],
+    [
+      "causal-inference",
+      1
+    ],
+    [
+      "counterfactuals",
+      1
+    ],
+    [
+      "digital-twin",
+      1
+    ],
+    [
+      "fastapi",
+      1
+    ],
+    [
+      "react",
+      1
+    ]
+  ],
+  "projects": [
+    {
+      "id": "voicedesk",
+      "title": "VOICEDESK",
+      "repoName": "voicedesk",
+      "category": "AI & AGENTS",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/voicedesk.png",
+      "metric": "<850ms Voice \u00b7 pgvector RAG",
+      "accent": "lime",
+      "description": "VoiceDesk \u2014 Multi-tenant AI-Powered Voice Receptionist SaaS with Vapi inbound telephony, RAG knowledge assistant, and concurrency-safe appointment scheduling",
+      "highlights": [
+        "Multilingual real-time AI voice receptionist integrating Vapi.ai telephony webhooks with async FastAPI.",
+        "Extracts caller intent, structured entities, and booking actions grounded via PostgreSQL pgvector semantic retrieval.",
+        "Sustains sub-850ms roundtrip audio latency with React/TypeScript live console."
+      ],
+      "stack": [
+        "Python 3.11",
+        "FastAPI",
+        "Vapi.ai",
+        "pgvector",
+        "PostgreSQL",
+        "WebSockets"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/voicedesk",
+      "liveUrl": "https://voicedesk-six.vercel.app",
+      "updatedAt": "2026-11-25",
+      "isLiveSynced": false
+    },
+    {
+      "id": "VERDICT.AI",
+      "title": "VERDICT.AI",
+      "repoName": "VERDICT.AI",
+      "category": "AI & AGENTS",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/VERDICT.AI.png",
+      "metric": "Adversarial LangGraph Committee",
+      "accent": "lime",
+      "description": "Adversarial multi-agent investment committee in Next.js, TypeScript & LangGraph.js with Bull/Bear debate & Judge rulings",
+      "highlights": [
+        "Adversarial multi-agent reasoning engine built with LangGraph.js, Next.js 14, and Tailwind CSS.",
+        "Coordinates opposing Bull & Bear analyst agents with citation scoring, Judge consensus node, and structured rulings."
+      ],
+      "stack": [
+        "LangGraph.js",
+        "Next.js 14",
+        "TypeScript",
+        "OpenAI API",
+        "SSE",
+        "Tailwind"
+      ],
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/VERDICT.AI",
+      "liveUrl": "https://verdict-ai-kappa-one.vercel.app",
+      "updatedAt": "2026-12-11",
+      "isLiveSynced": false
+    },
+    {
+      "id": "chronogit",
+      "title": "CHRONOGIT",
+      "repoName": "chronogit",
+      "category": "CORE SYSTEMS",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/chronogit.png",
+      "metric": "C++20 Content-Addressable VCS",
+      "accent": "lime",
+      "description": "ChronoGit: Lightweight C++20 Content-Addressable Version Control Engine built from scratch with Myers Diff, 3-Way Merge, FSCK Integrity, and Interactive DAG Visualizer.",
+      "highlights": [
+        "Custom version control engine built from scratch in C++20 with SHA-256 object hashing and zlib compression.",
+        "Implemented DAG commit history traversal, 3-way merge algorithms, atomic staging, and CMake unit test suite.",
+        "Verified zero memory leaks via Valgrind and published interactive explorer on GitHub Pages."
+      ],
+      "stack": [
+        "C++20",
+        "POSIX APIs",
+        "SHA-256",
+        "DAGs",
+        "CMake",
+        "Valgrind"
+      ],
+      "language": "C++",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/chronogit",
+      "liveUrl": "https://parvinder10.github.io/chronogit/",
+      "updatedAt": "2026-11-24",
+      "isLiveSynced": false
+    },
+    {
+      "id": "indexforge",
+      "title": "INDEXFORGE",
+      "repoName": "indexforge",
+      "category": "CORE SYSTEMS",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/indexforge.png",
+      "metric": "<15ms Search \u00b7 1,200+ QPS",
+      "accent": "lime",
+      "description": "IndexForge \u2014 High-Performance Full-Text Search Engine in C++20 with BM25, TF-IDF, Postings Compression, FastAPI, and React UI",
+      "highlights": [
+        "High-performance C++20 full-text search engine and inverted postings indexer with BM25 & TF-IDF scoring.",
+        "Memory-mapped I/O, SIMD postings compression, and multi-threaded LRU caching achieving sub-15ms retrieval."
+      ],
+      "stack": [
+        "C++20",
+        "BM25",
+        "TF-IDF",
+        "SIMD",
+        "mmap",
+        "POSIX Threads"
+      ],
+      "language": "C++",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/indexforge",
+      "liveUrl": "https://frontend-six-chi-lbmk3wkyeu.vercel.app",
+      "updatedAt": "2026-11-24",
+      "isLiveSynced": false
+    },
+    {
+      "id": "pulse-hospital-no-show-prediction",
+      "title": "PULSE",
+      "repoName": "pulse-hospital-no-show-prediction",
+      "category": "DATA & ML",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/pulse-hospital-no-show-prediction.png",
+      "metric": "Calibrated ML \u00b7 19/19 Pytest",
+      "accent": "lime",
+      "description": "PULSE \u2014 Hospital Appointment No-Show Prediction & Operational Decision Support | FastAPI, Streamlit, Scikit-learn, Algions Assessment",
+      "highlights": [
+        "Leakage-free clinical appointment probability calibration platform powered by Scikit-learn & FastAPI.",
+        "Enforces strict temporal splits, isotonic probability calibration, and 19/19 automated Pytest checks.",
+        "Live clinical triage interface hosted on Streamlit."
+      ],
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "FastAPI",
+        "Calibration",
+        "Pytest",
+        "Streamlit"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/pulse-hospital-no-show-prediction",
+      "liveUrl": "https://pulse-hospital-no-show-prediction.streamlit.app",
+      "updatedAt": "2026-11-24",
+      "isLiveSynced": false
+    },
+    {
+      "id": "IdentityGuardian-AI",
+      "title": "IDENTITYGUARDIAN",
+      "repoName": "IdentityGuardian-AI",
+      "category": "DATA & ML",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/IdentityGuardian-AI.png",
+      "metric": "Self-Healing VLM + GraphRAG",
+      "accent": "lime",
+      "description": "Self-healing multimodal KYC & VLM document verification pipeline using PyTorch, PEFT/LoRA, OCR, and Neo4j",
+      "highlights": [
+        "Self-healing multimodal KYC & document verification pipeline combining VLM OCR with contrast/deskew recovery.",
+        "Face-crop cosine similarity scoring routing uncertain cases into Neo4j fraud ring graph analysis."
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Hugging Face VLMs",
+        "PEFT/LoRA",
+        "Neo4j",
+        "FastAPI"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/IdentityGuardian-AI",
+      "liveUrl": "",
+      "updatedAt": "2026-12-05",
+      "isLiveSynced": false
+    },
+    {
+      "id": "bidwatch",
+      "title": "BIDWATCH",
+      "repoName": "bidwatch",
+      "category": "DATA & ML",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/bidwatch.png",
+      "metric": "120,000+ Contracts \u00b7 Benford Audit",
+      "accent": "lime",
+      "description": "BIDWATCH: Public Procurement Intelligence and Investigative Analytics Platform",
+      "highlights": [
+        "Public procurement anti-collusion investigation platform ingesting 120,000+ municipal contract records.",
+        "Designed PostgreSQL 16 star schemas with CTEs and window functions flagging anomalous bid clusters (p < 0.01).",
+        "Interactive Benford's Law forensic compliance dashboards live on Streamlit."
+      ],
+      "stack": [
+        "Python",
+        "PostgreSQL 16",
+        "Advanced SQL",
+        "Benford's Law",
+        "Power BI",
+        "Streamlit"
+      ],
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/bidwatch",
+      "liveUrl": "https://bidwatch.streamlit.app/",
+      "updatedAt": "2026-11-23",
+      "isLiveSynced": false
+    },
+    {
+      "id": "fincore-360",
+      "title": "FINCORE 360",
+      "repoName": "fincore-360",
+      "category": "RELIABILITY",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/fincore-360.png",
+      "metric": "33/33 Playwright + Vitest CI",
+      "accent": "lime",
+      "description": "FINCORE 360 - Financial Application Quality & Automation Platform | SDET & Fintech QA Portfolio",
+      "highlights": [
+        "Enterprise financial platform & automated verification suite achieving 33/33 passing tests in GitHub Actions CI.",
+        "Built an Independent Financial Calculation Oracle asserting reducing-balance compounding with zero ledger drift.",
+        "Automated API contract tests covering JWT/RBAC, HTTP 409 idempotency, and PostgreSQL/Prisma integrity."
+      ],
+      "stack": [
+        "TypeScript",
+        "Playwright",
+        "Vitest",
+        "React",
+        "Fastify",
+        "PostgreSQL"
+      ],
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/fincore-360",
+      "liveUrl": "https://fincore-360.vercel.app",
+      "updatedAt": "2026-11-27",
+      "isLiveSynced": false
+    }
+  ],
+  "resumes": [
+    {
+      "label": "GENERAL RESUME",
+      "sub": "Systems, Software & Architecture \u00b7 PDF",
+      "file": "assets/Parvinder_Kaur_General_Resume.pdf",
+      "filename": "Parvinder_Kaur_General_Resume.pdf"
+    },
+    {
+      "label": "SPECIALISED RESUME",
+      "sub": "Data Science, AI/ML & Agentic AI \u00b7 PDF",
+      "file": "assets/Parvinder_Kaur_AI_ML_DataScience_Resume.pdf",
+      "filename": "Parvinder_Kaur_AI_ML_DataScience_Resume.pdf"
+    }
+  ]
+}
