@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-14T22:54:11Z",
+  "generatedAt": "2026-12-12T21:16:38Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -30,9 +30,9 @@
   "stats": {
     "leetcode": "300+",
     "publicRepos": 27,
-    "liveApps": 8,
+    "liveApps": 7,
     "certifications": 6,
-    "curatedCount": 9
+    "curatedCount": 8
   },
   "experience": [
     {
@@ -168,7 +168,7 @@
   "autoDetectedSkills": [
     [
       "python",
-      14
+      13
     ],
     [
       "typescript",
@@ -236,30 +236,6 @@
     ]
   ],
   "projects": [
-    {
-      "id": "swiggy-trace",
-      "title": "SWIGGY TRACE",
-      "repoName": "swiggy-trace",
-      "category": "CORE SYSTEMS",
-      "featured": true,
-      "image": "",
-      "metric": "Python",
-      "accent": "lime",
-      "description": "SWIGGY TRACE \u2014 Evidence-grounded code-change impact and regression-test intelligence workbench",
-      "highlights": [
-        "SWIGGY TRACE \u2014 Evidence-grounded code-change impact and regression-test intelligence workbench"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/Parvinder10/swiggy-trace",
-      "liveUrl": "https://swiggy-trace.vercel.app",
-      "updatedAt": "2026-12-14",
-      "isLiveSynced": true
-    },
     {
       "id": "voicedesk",
       "title": "VOICEDESK",
