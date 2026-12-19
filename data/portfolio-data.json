@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-19T16:50:15Z",
+  "generatedAt": "2026-12-19T21:04:48Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -32,7 +32,7 @@
     "publicRepos": 27,
     "liveApps": 8,
     "certifications": 6,
-    "curatedCount": 9
+    "curatedCount": 10
   },
   "experience": [
     {
@@ -168,7 +168,7 @@
   "autoDetectedSkills": [
     [
       "python",
-      14
+      15
     ],
     [
       "typescript",
@@ -236,6 +236,30 @@
     ]
   ],
   "projects": [
+    {
+      "id": "RoleBridge",
+      "title": "ROLEBRIDGE",
+      "repoName": "RoleBridge",
+      "category": "CORE SYSTEMS",
+      "featured": true,
+      "image": "",
+      "metric": "Python",
+      "accent": "lime",
+      "description": "RoleBridge engineering project.",
+      "highlights": [
+        "Engineered under Parvinder10."
+      ],
+      "stack": [
+        "Python"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/RoleBridge",
+      "liveUrl": "",
+      "updatedAt": "2026-12-19",
+      "isLiveSynced": true
+    },
     {
       "id": "swiggy-trace",
       "title": "SWIGGY TRACE",
