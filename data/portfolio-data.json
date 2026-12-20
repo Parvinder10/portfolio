@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-20T17:05:32Z",
+  "generatedAt": "2026-12-20T21:21:34Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -179,36 +179,12 @@
       2
     ],
     [
-      "javascript",
-      2
-    ],
-    [
       "c++",
       2
     ],
     [
-      "data-analytics",
-      1
-    ],
-    [
-      "machine-learning",
-      1
-    ],
-    [
-      "plotly",
-      1
-    ],
-    [
-      "pyspark",
-      1
-    ],
-    [
-      "random-forest",
-      1
-    ],
-    [
-      "streamlit",
-      1
+      "javascript",
+      2
     ],
     [
       "java",
@@ -233,6 +209,30 @@
     [
       "react",
       1
+    ],
+    [
+      "data-analytics",
+      1
+    ],
+    [
+      "machine-learning",
+      1
+    ],
+    [
+      "plotly",
+      1
+    ],
+    [
+      "pyspark",
+      1
+    ],
+    [
+      "random-forest",
+      1
+    ],
+    [
+      "streamlit",
+      1
     ]
   ],
   "projects": [
@@ -254,10 +254,10 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/RoleBridge",
       "liveUrl": "",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": true
     },
     {
@@ -278,7 +278,7 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/swiggy-trace",
       "liveUrl": "https://swiggy-trace.vercel.app",
       "updatedAt": "2026-12-20",
@@ -310,10 +310,10 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/voicedesk",
       "liveUrl": "https://voicedesk-six.vercel.app",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -341,10 +341,10 @@
       ],
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/VERDICT.AI",
       "liveUrl": "https://verdict-ai-kappa-one.vercel.app",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -373,10 +373,10 @@
       ],
       "language": "C++",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/chronogit",
       "liveUrl": "https://parvinder10.github.io/chronogit/",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -404,10 +404,10 @@
       ],
       "language": "C++",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/indexforge",
       "liveUrl": "https://frontend-six-chi-lbmk3wkyeu.vercel.app",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -436,10 +436,10 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/pulse-hospital-no-show-prediction",
       "liveUrl": "https://pulse-hospital-no-show-prediction.streamlit.app",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -467,10 +467,10 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/IdentityGuardian-AI",
       "liveUrl": "",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -499,10 +499,10 @@
       ],
       "language": "HTML",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/bidwatch",
       "liveUrl": "https://bidwatch.streamlit.app/",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -531,10 +531,10 @@
       ],
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/fincore-360",
       "liveUrl": "https://fincore-360.vercel.app",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     }
   ],
