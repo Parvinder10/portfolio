@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-21T04:57:48Z",
+  "generatedAt": "2026-12-21T14:46:36Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -30,7 +30,7 @@
   "stats": {
     "leetcode": "300+",
     "publicRepos": 27,
-    "liveApps": 8,
+    "liveApps": 9,
     "certifications": 6,
     "curatedCount": 10
   },
@@ -256,8 +256,8 @@
       "topics": [],
       "stars": 1,
       "repoUrl": "https://github.com/Parvinder10/RoleBridge",
-      "liveUrl": "",
-      "updatedAt": "2026-12-20",
+      "liveUrl": "https://rolebridge-orcin.vercel.app",
+      "updatedAt": "2026-12-21",
       "isLiveSynced": true
     },
     {
