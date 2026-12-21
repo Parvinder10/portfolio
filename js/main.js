@@ -260,6 +260,15 @@ function getCertEmblemSvg(c, large) {
   const theme = c.certTheme || '';
   const iconType = c.certIcon || 'code';
 
+  if (theme === 'oracle') {
+    return `
+      <svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="4" y="4" width="56" height="56" rx="14" fill="#1F1F1F" stroke="#F80000" stroke-width="2.2"/>
+        <rect x="13" y="23" width="38" height="18" rx="9" fill="none" stroke="#F80000" stroke-width="3.6"/>
+        <text x="32" y="52" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="8" font-weight="700">OCI 2026</text>
+      </svg>
+    `;
+  }
   if (theme === 'databricks') {
     return `
       <svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true">
@@ -359,7 +368,7 @@ function renderCredentials() {
     pillsEl.innerHTML = Array.from({ length: totalPages }, (_, pg) => {
       const pStart = pg * pageSize + 1;
       const pEnd = Math.min((pg + 1) * pageSize, creds.length);
-      return `<button type="button" class="f-pill ${pg === currentPage ? 'active' : ''}" data-cert-page="${pg}">${pg === 0 ? '2026' : '2025'} (${String(pStart).padStart(2, '0')}–${String(pEnd).padStart(2, '0')})</button>`;
+      return `<button type="button" class="f-pill ${pg === currentPage ? 'active' : ''}" data-cert-page="${pg}">P${pg + 1} (${String(pStart).padStart(2, '0')}–${String(pEnd).padStart(2, '0')})</button>`;
     }).join('');
     pillsEl.querySelectorAll('[data-cert-page]').forEach((btn) => {
       btn.addEventListener('click', () => {
