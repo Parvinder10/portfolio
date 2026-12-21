@@ -1,4 +1,4 @@
-import { loadDynamicPortfolio } from './github-sync.js';
+import { loadDynamicPortfolio } from './github-sync.js?v=20261225';
 
 let portfolioData = null;
 let activeCategory = 'ALL';

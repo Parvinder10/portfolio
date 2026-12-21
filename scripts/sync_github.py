@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "portfolio-data.json"
-IGNORED_SUFFIXES = {"portfolio", "lpu_javadsa_stp25"}
+IGNORED_SUFFIXES = {"portfolio", "lpu_javadsa_stp25", "causaltwin"}
 BASELINE_CUTOFF_DATE = "2026-12-14"
 
 

@@ -6,7 +6,7 @@
  */
 
 const CACHE_TTL_MS = 15 * 60 * 1000;
-const IGNORED_REPOS = new Set(['portfolio', 'lpu_javadsa_stp25']);
+const IGNORED_REPOS = new Set(['portfolio', 'lpu_javadsa_stp25', 'causaltwin']);
 const BASELINE_CUTOFF_DATE = '2026-12-14';
 
 export function classifyRepo(repo) {
@@ -21,7 +21,7 @@ export async function loadDynamicPortfolio(onLiveUpdate) {
   const resp = await fetch('./data/portfolio-data.json', { cache: 'no-store' });
   const baseData = await resp.json();
   const username = baseData.githubUsername;
-  const cacheKey = `gh_curated_sync_v5_${username}`;
+  const cacheKey = `gh_curated_sync_v6_${username}`;
 
   syncWithGitHub(username, baseData, cacheKey, false).then((updated) => {
     if (updated && typeof onLiveUpdate === 'function') {
