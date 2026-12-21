@@ -15,17 +15,93 @@ function esc(str) {
     .replace(/"/g, '&quot;');
 }
 
+function renderProjectSvg(p) {
+  const id = (p.id || '').toLowerCase();
+  if (id === 'rolebridge') {
+    return `
+      <div class="proj-svg-card">
+        <svg viewBox="0 0 420 220" role="img" aria-label="RoleBridge Evidence and Hybrid RAG Architecture">
+          <defs>
+            <pattern id="rb-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="420" height="220" fill="url(#rb-grid)"/>
+          <path d="M 96 105 L 154 105 M 252 105 L 308 105" stroke="#FF5400" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <polygon points="154,100 164,105 154,110" fill="#FF5400"/>
+          <polygon points="308,100 318,105 308,110" fill="#FF5400"/>
+          <rect x="24" y="68" width="76" height="74" rx="8" fill="#1E1E1E" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <path d="M 48 84 H 68 L 76 92 V 114 H 48 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+          <path d="M 68 84 V 92 H 76" fill="none" stroke="#FF5400" stroke-width="2"/>
+          <line x1="54" y1="100" x2="70" y2="100" stroke="#FF5400" stroke-width="2"/>
+          <line x1="54" y1="107" x2="66" y2="107" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+          <text x="62" y="131" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">DOC AI</text>
+          <rect x="164" y="60" width="90" height="90" rx="10" fill="#222222" stroke="#FF5400" stroke-width="2"/>
+          <circle cx="195" cy="92" r="5" fill="#FF5400"/>
+          <circle cx="225" cy="92" r="5" fill="#FFFFFF"/>
+          <circle cx="210" cy="116" r="5" fill="#FF5400"/>
+          <line x1="195" y1="92" x2="225" y2="92" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+          <line x1="195" y1="92" x2="210" y2="116" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+          <line x1="225" y1="92" x2="210" y2="116" stroke="#FF5400" stroke-width="1.5"/>
+          <text x="209" y="137" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">pgvector RRF</text>
+          <rect x="318" y="68" width="78" height="74" rx="8" fill="#1E1E1E" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+          <path d="M 357 82 L 372 88 V 101 C 372 110 357 117 357 117 C 357 117 342 110 342 101 V 88 Z" fill="none" stroke="#FF5400" stroke-width="2.2"/>
+          <polyline points="351,100 355,104 364,95" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+          <text x="357" y="131" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">RULES · MCP</text>
+        </svg>
+      </div>
+    `;
+  }
+  if (id === 'swiggy-trace') {
+    return `
+      <div class="proj-svg-card">
+        <svg viewBox="0 0 420 220" role="img" aria-label="Swiggy Trace AST Impact Graph">
+          <defs>
+            <pattern id="st-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="420" height="220" fill="url(#st-grid)"/>
+          <line x1="88" y1="110" x2="188" y2="75" stroke="#FF5400" stroke-width="2.2"/>
+          <line x1="88" y1="110" x2="188" y2="145" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+          <line x1="188" y1="75" x2="322" y2="110" stroke="#FF5400" stroke-width="2.2"/>
+          <line x1="188" y1="145" x2="322" y2="110" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+          <circle cx="88" cy="110" r="24" fill="#222222" stroke="#FF5400" stroke-width="2.2"/>
+          <text x="88" y="113" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">DIFF</text>
+          <rect x="150" y="54" width="76" height="42" rx="6" fill="#1E1E1E" stroke="#FF5400" stroke-width="2"/>
+          <text x="188" y="79" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">AST CALL</text>
+          <rect x="150" y="124" width="76" height="42" rx="6" fill="#1E1E1E" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+          <text x="188" y="149" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">SYMBOLS</text>
+          <rect x="284" y="80" width="94" height="60" rx="8" fill="#222222" stroke="#FFFFFF" stroke-width="1.8"/>
+          <polyline points="315,107 323,115 341,97" fill="none" stroke="#FF5400" stroke-width="2.8"/>
+          <text x="331" y="131" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700">PYTEST GATE</text>
+        </svg>
+      </div>
+    `;
+  }
+  return `
+    <div class="proj-svg-card">
+      <svg viewBox="0 0 420 220" role="img" aria-label="${esc(p.title)} Architecture Visual">
+        <defs>
+          <pattern id="gen-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="420" height="220" fill="url(#gen-grid)"/>
+        <polygon points="210,48 258,76 258,132 210,160 162,132 162,76" fill="#1F1F1F" stroke="#FF5400" stroke-width="2.5"/>
+        <circle cx="210" cy="104" r="18" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <circle cx="210" cy="104" r="6" fill="#FF5400"/>
+        <text x="210" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">${esc(p.title)}</text>
+      </svg>
+    </div>
+  `;
+}
+
 function renderThumbOrFallback(p) {
   if (p.image) {
     return `<img src="./${esc(p.image)}" alt="${esc(p.title)} architecture preview" loading="lazy" />`;
   }
-  return `
-    <div class="fv-fallback">
-      <span>// ${esc(p.category)} · ${esc(p.language)}</span>
-      <strong>${esc(p.title)}</strong>
-      <span>${esc(p.metric)}</span>
-    </div>
-  `;
+  return renderProjectSvg(p);
 }
 
 function renderAll(data) {
@@ -100,6 +176,7 @@ function renderAll(data) {
   ).join('');
 
   renderCredentials();
+  renderBadges();
 
   // RESUMES & LET'S CONNECT — Exactly 2 Resumes (GENERAL RESUME & SPECIALISED RESUME)
   const resumes = data.resumes || [
@@ -178,19 +255,92 @@ function resolveMediaPath(src) {
   return /^https?:\/\//i.test(src) ? src : `./${src}`;
 }
 
+function getCertEmblemSvg(c, large) {
+  const size = large ? 64 : 42;
+  const theme = c.certTheme || '';
+  const iconType = c.certIcon || 'code';
+
+  if (theme === 'databricks') {
+    return `
+      <svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="4" y="4" width="56" height="56" rx="14" fill="#1F1F1F" stroke="#FF5400" stroke-width="2.2"/>
+        <polygon points="32,14 48,22 32,30 16,22" fill="#FF5400"/>
+        <polyline points="16,32 32,40 48,32" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round"/>
+        <polyline points="16,41 32,49 48,41" fill="none" stroke="#FF5400" stroke-width="2.6" stroke-linejoin="round"/>
+      </svg>
+    `;
+  }
+
+  let innerSvg = '<path d="M22 22V42M42 22V42M22 32H42" stroke="#00EA64" stroke-width="4" stroke-linecap="round"/>';
+  if (iconType === 'sql') {
+    innerSvg = `
+      <ellipse cx="32" cy="22" rx="13" ry="5" fill="none" stroke="#00EA64" stroke-width="2.4"/>
+      <path d="M19 22V40C19 42.8 24.8 45 32 45C39.2 45 45 42.8 45 40V22" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M19 31C19 33.8 24.8 36 32 36C39.2 36 45 33.8 45 31" fill="none" stroke="#FF5400" stroke-width="2.2"/>
+    `;
+  } else if (iconType === 'role') {
+    innerSvg = `
+      <path d="M32 15L46 21V32C46 40 32 47 32 47C32 47 18 40 18 32V21L32 15Z" fill="none" stroke="#00EA64" stroke-width="2.4"/>
+      <polyline points="26,31 30,35 39,26" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    `;
+  } else if (iconType === 'algo') {
+    innerSvg = `
+      <circle cx="21" cy="24" r="4" fill="#00EA64"/><circle cx="43" cy="24" r="4" fill="#FF5400"/><circle cx="32" cy="42" r="4.5" fill="#FFFFFF"/>
+      <line x1="24" y1="26" x2="30" y2="38" stroke="rgba(255,255,255,0.75)" stroke-width="2.2"/>
+      <line x1="40" y1="26" x2="34" y2="38" stroke="#00EA64" stroke-width="2.2"/>
+      <line x1="25" y1="24" x2="39" y2="24" stroke="rgba(255,255,255,0.45)" stroke-width="1.8"/>
+    `;
+  } else if (iconType === 'python') {
+    innerSvg = `
+      <polyline points="24,25 17,32 24,39" fill="none" stroke="#00EA64" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="40,25 47,32 40,39" fill="none" stroke="#FF5400" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="35" y1="21" x2="29" y2="43" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+    `;
+  }
+
+  return `
+    <svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true">
+      <polygon points="32,4 57,18 57,46 32,60 7,46 7,18" fill="#1C1C1C" stroke="#00EA64" stroke-width="2.2"/>
+      ${innerSvg}
+    </svg>
+  `;
+}
+
+function renderCertVisual(c, isSpotlight) {
+  const src = resolveMediaPath(c.image);
+  if (src) {
+    return `<img ${isSpotlight ? 'id="spot-img"' : ''} src="${esc(src)}" alt="${esc(c.title)}" ${isSpotlight ? '' : 'loading="lazy"'} />`;
+  }
+  if (isSpotlight) {
+    return `
+      <div class="cert-svg-card">
+        ${getCertEmblemSvg(c, true)}
+        <div class="cert-svg-kicker">${esc(c.issuer)} · ${esc(c.certTag || c.date)}</div>
+        <div class="cert-svg-title">${esc(c.title)}</div>
+        ${c.credentialId ? `<div class="cert-svg-id">VERIFIED ID · ${esc(c.credentialId)}</div>` : ''}
+      </div>
+    `;
+  }
+  return `
+    <div class="cert-svg-card thumb-mode">
+      ${getCertEmblemSvg(c, false)}
+      <div class="cert-svg-kicker">${esc(c.issuer)} · ${esc(c.date)}</div>
+    </div>
+  `;
+}
+
 function renderCredentials() {
   const creds = portfolioData?.credentials || [];
   if (!creds.length) return;
-  const c = creds[activeCertIdx % creds.length];
+  activeCertIdx = ((activeCertIdx % creds.length) + creds.length) % creds.length;
+  const c = creds[activeCertIdx];
   document.getElementById('cert-index').textContent =
     `${String(activeCertIdx + 1).padStart(2, '0')}–${String(creds.length).padStart(2, '0')}`;
 
   const spotSrc = resolveMediaPath(c.image);
   const spotWrap = document.querySelector('#cert-spotlight .cert-img-wrap');
   if (spotWrap) {
-    spotWrap.innerHTML = spotSrc
-      ? `<img id="spot-img" src="${esc(spotSrc)}" alt="${esc(c.title)}" class="${c.isBadge ? 'cred-badge-img' : ''}" /><div class="liquid-edge"></div>`
-      : `<div class="fv-fallback"><span>${esc((c.issuer || '').toUpperCase())} · ${esc((c.date || '').toUpperCase())}</span><strong>${esc(c.title)}</strong><span>${esc(c.credentialId ? 'ID: ' + c.credentialId : 'VERIFIED DIGITAL CREDENTIAL')}</span></div><div class="liquid-edge"></div>`;
+    spotWrap.innerHTML = `${renderCertVisual(c, true)}<div class="liquid-edge"></div>`;
   }
 
   document.getElementById('spot-quote').textContent = c.quote;
@@ -198,14 +348,32 @@ function renderCredentials() {
   document.getElementById('spot-issuer').textContent = `${c.issuer} · ${c.date}`;
   document.getElementById('spot-link').href = c.verifyUrl || spotSrc || '#credentials';
 
-  document.getElementById('cert-thumbs-grid').innerHTML = creds.map((item, i) => {
-    const thumbSrc = resolveMediaPath(item.image);
+  const pageSize = 6;
+  const totalPages = Math.ceil(creds.length / pageSize);
+  const currentPage = Math.floor(activeCertIdx / pageSize);
+  const start = currentPage * pageSize;
+  const pageItems = creds.slice(start, start + pageSize);
+
+  const pillsEl = document.getElementById('cert-page-pills');
+  if (pillsEl && totalPages > 1) {
+    pillsEl.innerHTML = Array.from({ length: totalPages }, (_, pg) => {
+      const pStart = pg * pageSize + 1;
+      const pEnd = Math.min((pg + 1) * pageSize, creds.length);
+      return `<button type="button" class="f-pill ${pg === currentPage ? 'active' : ''}" data-cert-page="${pg}">${pg === 0 ? '2026' : '2025'} (${String(pStart).padStart(2, '0')}–${String(pEnd).padStart(2, '0')})</button>`;
+    }).join('');
+    pillsEl.querySelectorAll('[data-cert-page]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCertIdx = Number(btn.dataset.certPage) * pageSize;
+        renderCredentials();
+      });
+    });
+  }
+
+  document.getElementById('cert-thumbs-grid').innerHTML = pageItems.map((item, offset) => {
+    const realIdx = start + offset;
     return `
-      <button type="button" class="thumb-item ${i === activeCertIdx ? 'active' : ''}" data-cert-idx="${i}">
-        ${thumbSrc
-          ? `<img src="${esc(thumbSrc)}" alt="${esc(item.title)}" class="${item.isBadge ? 'cred-badge-thumb' : ''}" loading="lazy" />`
-          : `<div class="fv-fallback" style="height:112px;"><span>${esc((item.issuer || '').toUpperCase())}</span><strong style="font-size:0.86rem;line-height:1.2;">${esc(item.title)}</strong><span>${esc((item.date || '').toUpperCase())}</span></div>`
-        }
+      <button type="button" class="thumb-item ${realIdx === activeCertIdx ? 'active' : ''}" data-cert-idx="${realIdx}">
+        ${renderCertVisual(item, false)}
         <div class="thumb-label">${esc(item.title)}</div>
       </button>
     `;
@@ -217,6 +385,38 @@ function renderCredentials() {
       renderCredentials();
     });
   });
+}
+
+function renderBadges() {
+  const grid = document.getElementById('credly-badges-grid');
+  if (!grid) return;
+  const badges = portfolioData?.badges || [];
+  const lbl = document.getElementById('badges-count-lbl');
+  if (lbl) lbl.textContent = `CREDLY VERIFIED · ${String(badges.length).padStart(2, '0')} DIGITAL BADGES`;
+
+  grid.innerHTML = badges.map((b) => {
+    const imgSrc = resolveMediaPath(b.image);
+    return `
+      <article class="badge-card">
+        <div class="badge-stage">
+          <span class="badge-chip">CREDLY</span>
+          ${imgSrc
+            ? `<img src="${esc(imgSrc)}" alt="${esc(b.title)}" loading="lazy" />`
+            : getCertEmblemSvg({ certTheme: 'databricks' }, true)
+          }
+        </div>
+        <div class="badge-body">
+          <div>
+            <div class="badge-meta-row">${esc(b.issuer)} · ${esc(b.date)}</div>
+            <h3 class="badge-title">${esc(b.title)}</h3>
+          </div>
+          <a href="${esc(b.verifyUrl || 'https://www.credly.com/users/parvinder-kaur.9554817a/badges')}" target="_blank" rel="noopener" class="badge-verify-link">
+            <span>VERIFY BADGE</span><span>↗</span>
+          </a>
+        </div>
+      </article>
+    `;
+  }).join('');
 }
 
 function getFilteredProjects() {
@@ -298,13 +498,11 @@ function openProjectModal(id) {
   document.getElementById('pm-title').textContent = p.title;
 
   const visWrap = document.getElementById('pm-visual-wrap');
-  const pmImg = document.getElementById('pm-img');
-  if (p.image) {
-    pmImg.src = `./${p.image}`;
-    pmImg.alt = `${p.title} architecture preview`;
+  if (visWrap) {
+    visWrap.innerHTML = p.image
+      ? `<img id="pm-img" src="./${esc(p.image)}" alt="${esc(p.title)} architecture preview" />`
+      : renderProjectSvg(p);
     visWrap.style.display = 'block';
-  } else {
-    visWrap.style.display = 'none';
   }
 
   document.getElementById('pm-metric').textContent = p.metric || p.language;

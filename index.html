@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261222" />
+  <link rel="stylesheet" href="./styles.css?v=20261223" />
 </head>
 <body>
   <!-- Live interactive constellation canvas -->
@@ -44,6 +44,7 @@
           <a href="#education" class="b-link"><span>EDUCATION</span><span class="b-arrow">↗</span></a>
           <a href="#skills" class="b-link"><span>ARCHITECTURE</span><span class="b-arrow">↗</span></a>
           <a href="#credentials" class="b-link"><span>CREDENTIALS</span><span class="b-arrow">↗</span></a>
+          <a href="#badges" class="b-link"><span>DIGITAL BADGES</span><span class="b-arrow">↗</span></a>
           <a href="#connect-bars" class="b-link"><span>RESUMES &amp; CONNECT</span><span class="b-arrow">↗</span></a>
           <div class="b-divider"></div>
           <a href="mailto:parvkaur3010@gmail.com" class="b-email">parvkaur3010@gmail.com</a>
@@ -270,7 +271,7 @@
         <div class="cred-stagger-head">
           <div class="cred-left-head">
             <h2 class="display-title reveal-up">VERIFIED</h2>
-            <span class="mono-index" id="cert-index">01–19</span>
+            <span class="mono-index" id="cert-index">01–12</span>
           </div>
           <div class="cred-right-head">
             <p class="cred-intro">
@@ -302,11 +303,34 @@
           <div class="cert-thumbs-col">
             <div class="cert-thumbs-grid" id="cert-thumbs-grid"></div>
             <div class="cert-nav-row">
-              <button class="round-btn round-white magnetic" id="cert-prev" type="button" aria-label="Previous certificate">←</button>
-              <button class="round-btn round-black magnetic" id="cert-next" type="button" aria-label="Next certificate">→</button>
+              <div class="cert-page-pills" id="cert-page-pills"></div>
+              <div class="cert-nav-btns">
+                <button class="round-btn round-white magnetic" id="cert-prev" type="button" aria-label="Previous certificate">←</button>
+                <button class="round-btn round-black magnetic" id="cert-next" type="button" aria-label="Next certificate">→</button>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- DIGITAL BADGES (CREDLY WALLET — SEPARATE ALIGNED SECTION) -->
+    <section class="badges-sec" id="badges">
+      <div class="container">
+        <div class="badges-head">
+          <div class="badges-head-left">
+            <span class="mono-label" id="badges-count-lbl">CREDLY VERIFIED · 07 DIGITAL BADGES</span>
+            <h2 class="display-title reveal-up">DIGITAL BADGES</h2>
+          </div>
+          <div class="badges-head-right">
+            <p class="cred-intro">
+              Verified issuer emblems earned across IBM SkillsBuild, The Linux Foundation, and MongoDB AI, Vector Search &amp; RAG tracks.
+            </p>
+            <a href="https://www.credly.com/users/parvinder-kaur.9554817a/badges" target="_blank" rel="noopener" class="btn-outline-sharp magnetic">Credly Public Wallet ↗</a>
+          </div>
+        </div>
+
+        <div class="badges-grid" id="credly-badges-grid"></div>
       </div>
     </section>
 
@@ -379,6 +403,6 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script type="module" src="./js/main.js?v=20261222"></script>
+  <script type="module" src="./js/main.js?v=20261223"></script>
 </body>
 </html>
