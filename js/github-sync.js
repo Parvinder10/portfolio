@@ -21,7 +21,7 @@ export async function loadDynamicPortfolio(onLiveUpdate) {
   const resp = await fetch('./data/portfolio-data.json', { cache: 'no-store' });
   const baseData = await resp.json();
   const username = baseData.githubUsername;
-  const cacheKey = `gh_curated_sync_v6_${username}`;
+  const cacheKey = `gh_curated_sync_v7_${username}`;
 
   syncWithGitHub(username, baseData, cacheKey, false).then((updated) => {
     if (updated && typeof onLiveUpdate === 'function') {
@@ -122,7 +122,7 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
     const newlyBuilt = merged.filter((p) => p.isLiveSynced).sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
 
     for (const p of baseData.projects) {
-      if (!curated.some((c) => c.id === p.id)) curated.push(p);
+      if (!newlyBuilt.some((c) => c.id === p.id) && !curated.some((c) => c.id === p.id)) curated.push(p);
     }
 
     const finalProjects = [...newlyBuilt, ...curated];
