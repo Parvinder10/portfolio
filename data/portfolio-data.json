@@ -1,14 +1,14 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-21T18:49:41Z",
+  "generatedAt": "2026-12-21T19:00:55Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
     "monogram": "PK",
     "photo": "assets/profile_pic.jpg",
     "cvFile": "assets/Parvinder_Kaur_General_Resume.pdf",
-    "motto": "CRAFT · PRECISION · VELOCITY",
-    "quote": "“Those who aspire to great engineering never settle for fragile abstractions — build systems that endure.”",
+    "motto": "CRAFT \u00b7 PRECISION \u00b7 VELOCITY",
+    "quote": "\u201cThose who aspire to great engineering never settle for fragile abstractions \u2014 build systems that endure.\u201d",
     "tagline": "Computer Science undergraduate (Class of 2027) crafting resilient C++20 engines, self-healing multimodal AI pipelines, and verified distributed software.",
     "email": "parvkaur3010@gmail.com",
     "phone": "+91 6378020346",
@@ -21,7 +21,7 @@
     "education": [
       {
         "institution": "Lovely Professional University",
-        "degree": "B.Tech in Computer Science & Engineering (2023 – 2027)",
+        "degree": "B.Tech in Computer Science & Engineering (2023 \u2013 2027)",
         "cgpa": "7.23",
         "hometown": "Alwar, Rajasthan"
       }
@@ -37,37 +37,37 @@
   },
   "experience": [
     {
-      "role": "DELOITTE — FORENSIC & ANALYTICS SIMULATION (FORAGE)",
+      "role": "DELOITTE \u2014 FORENSIC & ANALYTICS SIMULATION (FORAGE)",
       "period": "DEC 2026",
       "detail": "Investigated operational telemetry anomalies and built executive visual models using SQL, Python, Power BI, and Excel."
     },
     {
-      "role": "JPMORGAN CHASE & CO. — SOFTWARE ENGINEERING (FORAGE)",
+      "role": "JPMORGAN CHASE & CO. \u2014 SOFTWARE ENGINEERING (FORAGE)",
       "period": "JUN 2026",
       "detail": "Configured Apache Kafka event consumers with H2 relational persistence and validated Spring REST API controllers."
     },
     {
-      "role": "CIPHERSCHOOLS — ALGORITHMS & SYSTEMS TRAINING",
-      "period": "JUN–JUL 2025",
+      "role": "CIPHERSCHOOLS \u2014 ALGORITHMS & SYSTEMS TRAINING",
+      "period": "JUN\u2013JUL 2025",
       "detail": "Intensive data structures & algorithms engineering; solved 300+ LeetCode problems emphasizing optimal complexity."
     },
     {
-      "role": "BOSCH CLUB — VICE PRESIDENT",
-      "period": "AUG 2025 – PRESENT",
+      "role": "BOSCH CLUB \u2014 VICE PRESIDENT",
+      "period": "AUG 2025 \u2013 PRESENT",
       "detail": "Spearheaded campus engineering workshops, technical operations, and student hackathons."
     },
     {
-      "role": "MEETMUX HACKATHON — TOP 3 PODIUM",
+      "role": "MEETMUX HACKATHON \u2014 TOP 3 PODIUM",
       "period": "SEP 2026",
       "detail": "Secured Top 3 placement out of competing teams through end-to-end architecture and live prototype execution."
     },
     {
-      "role": "CODE BREAKERS CLUB — PROMOTION & EVENT MANAGER",
-      "period": "AUG 2025 – PRESENT",
+      "role": "CODE BREAKERS CLUB \u2014 PROMOTION & EVENT MANAGER",
+      "period": "AUG 2025 \u2013 PRESENT",
       "detail": "Managed promotions and coordinated technical coding workshops and student events at LPU."
     },
     {
-      "role": "SNH26 SPECTOV HACKATHON — TOP 30 PERFORMER (OF 300+)",
+      "role": "SNH26 SPECTOV HACKATHON \u2014 TOP 30 PERFORMER (OF 300+)",
       "period": "2026",
       "detail": "Ranked among the top 30 performers out of 300+ participants for end-to-end technical engineering execution."
     },
@@ -145,7 +145,7 @@
       "quote": "ORACLE CERTIFIED FOUNDATIONS ASSOCIATE CREDENTIAL VALID THROUGH DEC 2028 COVERING CLOUD COMPUTING, IAM, NETWORKING & DATA INFRASTRUCTURE."
     },
     {
-      "title": "The MCP Course: Unit 1 — Fundamentals of MCP",
+      "title": "The MCP Course: Unit 1 \u2014 Fundamentals of MCP",
       "issuer": "Hugging Face",
       "date": "Dec 2026",
       "image": "assets/certificates/HuggingFace_MCP_Unit1.webp",
@@ -158,12 +158,12 @@
       "date": "Dec 2026",
       "image": "",
       "certTheme": "databricks",
-      "certTag": "AI AGENTS · TOOL CALLING · ORCHESTRATION",
+      "certTag": "AI AGENTS \u00b7 TOOL CALLING \u00b7 ORCHESTRATION",
       "verifyUrl": "./assets/certificates/Databricks_AI_Agent_Fundamentals.pdf",
       "quote": "DATABRICKS ACADEMY ACCREDITATION COURSE COVERING AUTONOMOUS AI AGENTS, TOOL USE, GUARDRAILS & WORKFLOW DESIGN."
     },
     {
-      "title": "Academy Accreditation — Generative AI Fundamentals",
+      "title": "Academy Accreditation \u2014 Generative AI Fundamentals",
       "issuer": "Databricks Academy",
       "date": "Dec 2026",
       "image": "",
@@ -171,7 +171,7 @@
       "verifyUrl": "https://credentials.databricks.com/061a119a-7a54-4a28-8bbf-0b36037e23e3#acc.ghVTAzSc",
       "quote": "VERIFIED DATABRICKS ACADEMY ACCREDITATION COVERING GENERATIVE AI FUNDAMENTALS, RAG ARCHITECTURE AND LLM EVALUATION.",
       "certTheme": "databricks",
-      "certTag": "GENAI · RAG · LLM EVAL"
+      "certTag": "GENAI \u00b7 RAG \u00b7 LLM EVAL"
     },
     {
       "title": "Software Engineer Intern (Role)",
@@ -243,8 +243,8 @@
     },
     {
       "title": "Data Structures & Algorithms in Java",
-      "issuer": "CipherSchools · LPU",
-      "date": "Jun–Jul 2025",
+      "issuer": "CipherSchools \u00b7 LPU",
+      "date": "Jun\u2013Jul 2025",
       "image": "assets/cipher_schools_cert.jpg",
       "quote": "INTENSIVE DATA STRUCTURES & ALGORITHMS ENGINEERING PROGRAM BACKED BY 300+ LEETCODE SOLVES.",
       "verifyUrl": "https://www.cipherschools.com/certificate/preview?id=6883aa07ca64e035786b1ed3"
@@ -357,7 +357,7 @@
       "category": "AI & AGENTS",
       "featured": true,
       "image": "",
-      "metric": "93 Backend CI · 13 E2E · nDCG@10 0.9054",
+      "metric": "93 Backend CI \u00b7 13 E2E \u00b7 nDCG@10 0.9054",
       "accent": "lime",
       "description": "Evidence-based AI for Hiring and Talent Intelligence platform built with FastAPI, PostgreSQL 16 (pgvector), Next.js 16, Document AI (pypdf/python-docx), O*NET v29.0 / ESCO v1.2 / NYC ETL pipelines, deterministic eligibility rules, resumable 8-step agentic workflows, and an audited MCP server.",
       "highlights": [
@@ -393,9 +393,9 @@
       "category": "CORE SYSTEMS",
       "featured": true,
       "image": "",
-      "metric": "AST Diff · Call-Graph & Pytest",
+      "metric": "AST Diff \u00b7 Call-Graph & Pytest",
       "accent": "lime",
-      "description": "SWIGGY TRACE — Evidence-grounded code-change impact and regression-test intelligence workbench",
+      "description": "SWIGGY TRACE \u2014 Evidence-grounded code-change impact and regression-test intelligence workbench",
       "highlights": [
         "Parses Python AST symbols, imports, calls, and Git unified diffs across multi-repo open-source and synthetic targets.",
         "Maps changed symbols to downstream callers with verbatim line-cited evidence and ranked test-risk scores.",
@@ -426,9 +426,9 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/voicedesk.png",
-      "metric": "<850ms Voice · pgvector RAG",
+      "metric": "<850ms Voice \u00b7 pgvector RAG",
       "accent": "lime",
-      "description": "VoiceDesk — Multi-tenant AI-Powered Voice Receptionist SaaS with Vapi inbound telephony, RAG knowledge assistant, and concurrency-safe appointment scheduling",
+      "description": "VoiceDesk \u2014 Multi-tenant AI-Powered Voice Receptionist SaaS with Vapi inbound telephony, RAG knowledge assistant, and concurrency-safe appointment scheduling",
       "highlights": [
         "Multilingual real-time AI voice receptionist integrating Vapi.ai telephony webhooks with async FastAPI.",
         "Extracts caller intent, structured entities, and booking actions grounded via PostgreSQL pgvector semantic retrieval.",
@@ -521,9 +521,9 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/indexforge.png",
-      "metric": "<15ms Search · 1,200+ QPS",
+      "metric": "<15ms Search \u00b7 1,200+ QPS",
       "accent": "lime",
-      "description": "IndexForge — High-Performance Full-Text Search Engine in C++20 with BM25, TF-IDF, Postings Compression, FastAPI, and React UI",
+      "description": "IndexForge \u2014 High-Performance Full-Text Search Engine in C++20 with BM25, TF-IDF, Postings Compression, FastAPI, and React UI",
       "highlights": [
         "High-performance C++20 full-text search engine and inverted postings indexer with BM25 & TF-IDF scoring.",
         "Memory-mapped I/O, SIMD postings compression, and multi-threaded LRU caching achieving sub-15ms retrieval."
@@ -552,9 +552,9 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/pulse-hospital-no-show-prediction.png",
-      "metric": "Calibrated ML · 19/19 Pytest",
+      "metric": "Calibrated ML \u00b7 19/19 Pytest",
       "accent": "lime",
-      "description": "PULSE — Hospital Appointment No-Show Prediction & Operational Decision Support | FastAPI, Streamlit, Scikit-learn, Algions Assessment",
+      "description": "PULSE \u2014 Hospital Appointment No-Show Prediction & Operational Decision Support | FastAPI, Streamlit, Scikit-learn, Algions Assessment",
       "highlights": [
         "Leakage-free clinical appointment probability calibration platform powered by Scikit-learn & FastAPI.",
         "Enforces strict temporal splits, isotonic probability calibration, and 19/19 automated Pytest checks.",
@@ -615,7 +615,7 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/bidwatch.png",
-      "metric": "120,000+ Contracts · Benford Audit",
+      "metric": "120,000+ Contracts \u00b7 Benford Audit",
       "accent": "lime",
       "description": "BIDWATCH: Public Procurement Intelligence and Investigative Analytics Platform",
       "highlights": [
@@ -675,13 +675,13 @@
   "resumes": [
     {
       "label": "GENERAL RESUME",
-      "sub": "Systems, Software & Architecture · PDF",
+      "sub": "Systems, Software & Architecture \u00b7 PDF",
       "file": "assets/Parvinder_Kaur_General_Resume.pdf",
       "filename": "Parvinder_Kaur_General_Resume.pdf"
     },
     {
       "label": "SPECIALISED RESUME",
-      "sub": "Data Science, AI/ML & Agentic AI · PDF",
+      "sub": "Data Science, AI/ML & Agentic AI \u00b7 PDF",
       "file": "assets/Parvinder_Kaur_AI_ML_DataScience_Resume.pdf",
       "filename": "Parvinder_Kaur_AI_ML_DataScience_Resume.pdf"
     }
@@ -689,7 +689,7 @@
   "badges": [
     {
       "title": "AI Fundamentals: Foundations for Understanding AI",
-      "issuer": "IBM SkillsBuild · Credly",
+      "issuer": "IBM SkillsBuild \u00b7 Credly",
       "date": "Dec 2026",
       "image": "https://images.credly.com/images/e0644ccc-dd87-4e27-82e4-0facf461cd1f/AI_20Fundamentals_20Foundations_20for_20Understanding_20AI.png",
       "isBadge": true,
@@ -699,7 +699,7 @@
     },
     {
       "title": "AI and Innovation: How MongoDB Enables a Resilient AI Strategy",
-      "issuer": "MongoDB · Credly",
+      "issuer": "MongoDB \u00b7 Credly",
       "date": "Aug 2026",
       "image": "https://images.credly.com/images/c8a24500-d484-4e48-825a-de40b4c5c948/blob",
       "isBadge": true,
@@ -709,7 +709,7 @@
     },
     {
       "title": "Building AI Agents with MongoDB",
-      "issuer": "MongoDB · Credly",
+      "issuer": "MongoDB \u00b7 Credly",
       "date": "Aug 2026",
       "image": "https://images.credly.com/images/252ed95c-8043-44f5-ae1f-6f5a6cf313c4/blob",
       "isBadge": true,
@@ -719,7 +719,7 @@
     },
     {
       "title": "Building AI-Powered Search with MongoDB Vector Search",
-      "issuer": "MongoDB · Credly",
+      "issuer": "MongoDB \u00b7 Credly",
       "date": "Aug 2026",
       "image": "https://images.credly.com/images/730e9c82-7869-4288-b580-9f8500a94465/blob",
       "isBadge": true,
@@ -729,7 +729,7 @@
     },
     {
       "title": "Building RAG Apps Using MongoDB",
-      "issuer": "MongoDB · Credly",
+      "issuer": "MongoDB \u00b7 Credly",
       "date": "Aug 2026",
       "image": "https://images.credly.com/images/2aff887d-ee1e-479f-b26f-dcb20d647bd6/blob",
       "isBadge": true,
@@ -739,7 +739,7 @@
     },
     {
       "title": "MongoDB Basics for Students",
-      "issuer": "MongoDB · Credly",
+      "issuer": "MongoDB \u00b7 Credly",
       "date": "Aug 2026",
       "image": "https://images.credly.com/images/08974f21-b24f-4a0e-be9d-4ae904907259/blob",
       "isBadge": true,
@@ -749,7 +749,7 @@
     },
     {
       "title": "LFS101: Introduction to Linux",
-      "issuer": "The Linux Foundation · Credly",
+      "issuer": "The Linux Foundation \u00b7 Credly",
       "date": "Jun 2026",
       "image": "https://images.credly.com/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/blob",
       "isBadge": true,
