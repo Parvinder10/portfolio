@@ -140,6 +140,13 @@ function renderAll(data) {
       download: '',
     },
     {
+      title: 'CREDLY BADGE WALLET',
+      sub: 'IBM · LINUX FOUNDATION · MONGODB (7 VERIFIED BADGES)',
+      href: 'https://www.credly.com/users/parvinder-kaur.9554817a/badges',
+      external: true,
+      download: '',
+    },
+    {
       title: "LET'S CONNECT — EMAIL",
       sub: 'PARVKAUR3010@GMAIL.COM',
       href: `mailto:${data.profile.email}`,
@@ -166,25 +173,43 @@ function renderAll(data) {
   renderWork();
 }
 
+function resolveMediaPath(src) {
+  if (!src) return '';
+  return /^https?:\/\//i.test(src) ? src : `./${src}`;
+}
+
 function renderCredentials() {
   const creds = portfolioData?.credentials || [];
   if (!creds.length) return;
   const c = creds[activeCertIdx % creds.length];
   document.getElementById('cert-index').textContent =
     `${String(activeCertIdx + 1).padStart(2, '0')}–${String(creds.length).padStart(2, '0')}`;
-  document.getElementById('spot-img').src = `./${c.image}`;
-  document.getElementById('spot-img').alt = c.title;
+
+  const spotSrc = resolveMediaPath(c.image);
+  const spotWrap = document.querySelector('#cert-spotlight .cert-img-wrap');
+  if (spotWrap) {
+    spotWrap.innerHTML = spotSrc
+      ? `<img id="spot-img" src="${esc(spotSrc)}" alt="${esc(c.title)}" class="${c.isBadge ? 'cred-badge-img' : ''}" /><div class="liquid-edge"></div>`
+      : `<div class="fv-fallback"><span>${esc((c.issuer || '').toUpperCase())} · ${esc((c.date || '').toUpperCase())}</span><strong>${esc(c.title)}</strong><span>${esc(c.credentialId ? 'ID: ' + c.credentialId : 'VERIFIED DIGITAL CREDENTIAL')}</span></div><div class="liquid-edge"></div>`;
+  }
+
   document.getElementById('spot-quote').textContent = c.quote;
   document.getElementById('spot-title').textContent = c.title;
   document.getElementById('spot-issuer').textContent = `${c.issuer} · ${c.date}`;
-  document.getElementById('spot-link').href = `./${c.image}`;
+  document.getElementById('spot-link').href = c.verifyUrl || spotSrc || '#credentials';
 
-  document.getElementById('cert-thumbs-grid').innerHTML = creds.map((item, i) => `
-    <button type="button" class="thumb-item ${i === activeCertIdx ? 'active' : ''}" data-cert-idx="${i}">
-      <img src="./${esc(item.image)}" alt="${esc(item.title)}" loading="lazy" />
-      <div class="thumb-label">${esc(item.title)}</div>
-    </button>
-  `).join('');
+  document.getElementById('cert-thumbs-grid').innerHTML = creds.map((item, i) => {
+    const thumbSrc = resolveMediaPath(item.image);
+    return `
+      <button type="button" class="thumb-item ${i === activeCertIdx ? 'active' : ''}" data-cert-idx="${i}">
+        ${thumbSrc
+          ? `<img src="${esc(thumbSrc)}" alt="${esc(item.title)}" class="${item.isBadge ? 'cred-badge-thumb' : ''}" loading="lazy" />`
+          : `<div class="fv-fallback" style="height:112px;"><span>${esc((item.issuer || '').toUpperCase())}</span><strong style="font-size:0.86rem;line-height:1.2;">${esc(item.title)}</strong><span>${esc((item.date || '').toUpperCase())}</span></div>`
+        }
+        <div class="thumb-label">${esc(item.title)}</div>
+      </button>
+    `;
+  }).join('');
 
   document.querySelectorAll('.thumb-item').forEach((btn) => {
     btn.addEventListener('click', () => {
