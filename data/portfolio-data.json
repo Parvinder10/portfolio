@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2026-12-27T05:13:19Z",
+  "generatedAt": "2026-12-27T12:56:23Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -32,7 +32,7 @@
     "publicRepos": 27,
     "liveApps": 9,
     "certifications": 15,
-    "curatedCount": 10,
+    "curatedCount": 11,
     "badges": 7
   },
   "experience": [
@@ -282,7 +282,7 @@
   "autoDetectedSkills": [
     [
       "python",
-      14
+      15
     ],
     [
       "typescript",
@@ -330,6 +330,30 @@
     ]
   ],
   "projects": [
+    {
+      "id": "nightowl-intelligence",
+      "title": "NIGHTOWL INTELLIGENCE",
+      "repoName": "nightowl-intelligence",
+      "category": "CORE SYSTEMS",
+      "featured": true,
+      "image": "",
+      "metric": "Python",
+      "accent": "lime",
+      "description": "AI-powered unit economics, experimentation, and operational decision intelligence platform for Zippto Night Owl",
+      "highlights": [
+        "AI-powered unit economics, experimentation, and operational decision intelligence platform for Zippto Night Owl"
+      ],
+      "stack": [
+        "Python"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/Parvinder10/nightowl-intelligence",
+      "liveUrl": "",
+      "updatedAt": "2026-12-27",
+      "isLiveSynced": true
+    },
     {
       "id": "RoleBridge",
       "title": "ROLEBRIDGE",
