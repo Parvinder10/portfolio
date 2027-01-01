@@ -1,4 +1,4 @@
-import { loadDynamicPortfolio } from './github-sync.js?v=20261226';
+import { loadDynamicPortfolio } from './github-sync.js?v=20270101';
 
 let portfolioData = null;
 let activeCategory = 'ALL';
@@ -470,10 +470,18 @@ function renderWork() {
     </article>
   `).join('') || '<p class="mono-label">No matching flagship systems found.</p>';
 
-  document.getElementById('catalog-count').textContent =
-    `SHOWING ${String(list.length).padStart(2, '0')} OF ${String(portfolioData.projects.length).padStart(2, '0')} CURATED FLAGSHIPS`;
+  const showcaseIds = new Set(cards.map((c) => c.p.id));
+  const catalogList = list.filter((p) => !showcaseIds.has(p.id));
+  const catalogHead = document.querySelector('.catalog-head');
+  const visualGrid = document.getElementById('flagship-visual-grid');
 
-  document.getElementById('flagship-visual-grid').innerHTML = list.map((p) => `
+  if (catalogHead) catalogHead.style.display = catalogList.length ? '' : 'none';
+  if (visualGrid) visualGrid.style.display = catalogList.length ? '' : 'none';
+
+  document.getElementById('catalog-count').textContent =
+    `SHOWING ${String(catalogList.length).padStart(2, '0')} MORE (${String(list.length).padStart(2, '0')} TOTAL CURATED FLAGSHIPS)`;
+
+  visualGrid.innerHTML = catalogList.map((p) => `
     <article class="fv-card" data-project-id="${esc(p.id)}">
       <div class="fv-thumb">
         ${renderThumbOrFallback(p)}
