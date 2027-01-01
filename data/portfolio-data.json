@@ -1,6 +1,6 @@
 {
   "githubUsername": "Parvinder10",
-  "generatedAt": "2027-01-01T06:13:12Z",
+  "generatedAt": "2027-01-01T16:36:46Z",
   "profile": {
     "firstName": "PARVINDER",
     "lastName": "KAUR",
@@ -32,7 +32,7 @@
     "publicRepos": 27,
     "liveApps": 9,
     "certifications": 15,
-    "curatedCount": 11,
+    "curatedCount": 12,
     "badges": 7
   },
   "experience": [
@@ -579,6 +579,48 @@
       "liveUrl": "https://pulse-hospital-no-show-prediction.streamlit.app",
       "updatedAt": "2026-12-20",
       "isLiveSynced": false
+    },
+    {
+      "id": "forest-fire-intelligence",
+      "title": "FOREST FIRE INTELLIGENCE",
+      "repoName": "forest-fire-intelligence",
+      "category": "DATA & ML",
+      "featured": true,
+      "image": "assets/projects/forest-fire-intelligence.png",
+      "metric": "15,500 Events \u00b7 PySpark MLlib \u00b7 CI Passing",
+      "accent": "mint",
+      "description": "Distributed PySpark MLlib wildfire severity classification & 4-tab Streamlit/Plotly analytics dashboard (15,500 records)",
+      "highlights": [
+        "Trained distributed PySpark MLlib pipelines (StringIndexer, OneHotEncoder, VectorAssembler, RandomForestClassifier & DecisionTreeClassifier) strictly on pre-intensity geospatial and meteorological features.",
+        "Excluded post-ignition target-leaking signals (frp_mw, brightness_k) enforced by automated pytest data-contract checks in GitHub Actions CI.",
+        "Delivered a 4-tab dark-themed Streamlit + Plotly analytics command center alongside 14 exploratory and model evaluation visualizations."
+      ],
+      "stack": [
+        "Python",
+        "PySpark",
+        "Spark MLlib",
+        "Scikit-learn",
+        "Plotly",
+        "Streamlit",
+        "Pandas",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "language": "Python",
+      "topics": [
+        "data-analytics",
+        "machine-learning",
+        "plotly",
+        "pyspark",
+        "python",
+        "random-forest",
+        "streamlit"
+      ],
+      "stars": 1,
+      "repoUrl": "https://github.com/Parvinder10/forest-fire-intelligence",
+      "liveUrl": "",
+      "updatedAt": "2026-12-20",
+      "isLiveSynced": true
     },
     {
       "id": "IdentityGuardian-AI",
